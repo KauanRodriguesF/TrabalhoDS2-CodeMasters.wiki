@@ -20,7 +20,6 @@
 ### **4 - Clientes e Usuários**
 - **👥Clientes:** Produtores de conteúdo (estúdios, gravadoras).
 - **👤Usuários:** Assinantes ou usuários gratuitos (consumidores de conteúdo).
-- **💻Equipe de Desenvolvimento:** Engenheiros, designers e especialistas.
 - **📢Anunciantes:** Empresas que compram anúncios.
 
 ### **5 - Critérios de Qualidade**
@@ -37,7 +36,7 @@
 📌Plataforma de streaming (onde os usuários acessam o conteúdo e interagem com o sistema).
 
 ### **Atores Principais:**
-👤Usuário, 🛠️Equipe Desenvolvimento, 🎬Clientes, 🎧Anunciantes.
+👤Usuário, 🎬Clientes, 🎧Anunciantes.
 
 ![image](https://github.com/user-attachments/assets/05341223-fb5e-444a-8a75-cd62d794ba8c)
 
@@ -62,14 +61,6 @@
   O usuário acessa a página de configurações da conta. O sistema exibe opções de atualização, como e-mail ou senha. O usuário faz alterações, e o sistema salva as mudanças.
 - **➡️Gerenciar Plano**  
   O usuário pode acessar a seção de planos e assinaturas. O sistema exibe os planos disponíveis e o valor. O usuário escolhe um plano, faz o pagamento e o sistema atualiza o status da assinatura.
-
-#### **Equipe Desenvolvimento**
-- **➡️Desenvolver Plataforma**  
-  O desenvolvedor acessa o ambiente de desenvolvimento. O sistema solicita novos requisitos ou melhorias a serem feitas. O desenvolvedor implementa as mudanças e realiza o deploy para atualizar a plataforma.
-- **➡️Criar Interface**  
-  O designer acessa a ferramenta de design. O sistema exibe os templates das telas existentes. O designer cria novos designs ou ajustes e o sistema aplica as atualizações na interface.
-- **➡️Garantir Segurança**  
-  O especialista em segurança acessa os relatórios de vulnerabilidade do sistema. O sistema sugere correções baseadas nas análises. O especialista aplica patches de segurança e valida a proteção.
 
 #### **Anunciantes**
 - **➡️Comprar Anúncios**  
