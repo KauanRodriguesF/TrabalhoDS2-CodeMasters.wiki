@@ -74,7 +74,8 @@
 ---
 
 ## **3. Caso de Uso Crítico Especificado**
-📂[[Baixe o documento com a descrição completa do caso de uso] (https://github.com/user-attachments/files/18952071/Caso.de.Uso.Especificado.xlsx)](https://github.com/user-attachments/files/18952071/Caso.de.Uso.Especificado.xlsx)
+📂[[Baixe o documento com a descrição completa do caso de uso] 
+[Caso.de.Uso.Especificado.xlsx](https://github.com/user-attachments/files/19019999/Caso.de.Uso.Especificado.xlsx)
 
 ---
 
