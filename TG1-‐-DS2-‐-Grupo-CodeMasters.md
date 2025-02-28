@@ -38,7 +38,8 @@
 ### **Atores Principais:**
 👤Usuário, 🎬Clientes, 🎧Anunciantes.
 
-![image](https://github.com/user-attachments/assets/05341223-fb5e-444a-8a75-cd62d794ba8c)
+![Screenshot_1](https://github.com/user-attachments/assets/999f15f9-80cf-4bef-a5b4-74844f9919ef)
+
 
 
 ## **2. Descrição Resumida dos Casos de Uso**
