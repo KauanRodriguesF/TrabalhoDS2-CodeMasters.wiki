@@ -78,4 +78,4 @@
 ---
 
 ## **4. Diagrama UML**
-![Diagrama UML](https://github.com/user-attachments/assets/e4b66c7e-a631-4305-ab6b-ef2f30b255a9)
+![Diagrama Pronto drawio](https://github.com/user-attachments/assets/84cd53bd-fa2a-450e-abc4-692533461d86)
