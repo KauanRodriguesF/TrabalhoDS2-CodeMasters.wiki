@@ -1,4 +1,4 @@
-# Levantamento de Requisitos do Sistema de Streaming - Modelo FURPS+ 🎬
+# Levantamento de Requisitos do Sistema de Streaming - PrimeFlix 🎬
 
 ## 1. Funcionalidade (F - Functional) 🔧
 - **Cadastro e Gerenciamento de Contas:**
