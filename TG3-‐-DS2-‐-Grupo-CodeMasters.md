@@ -63,7 +63,7 @@
 # Especificação de Requisitos – PrimeFlix 📊
 
 ## 1. Introdução 📝
-Este documento apresenta a especificação dos requisitos do sistema **StreamFlex**, uma plataforma de streaming integrada com IA, que oferece conteúdos globais, interatividade social e uma experiência personalizada para os usuários. A especificação está dividida em requisitos funcionais (representados por casos de uso), requisitos não funcionais e regras de negócio, garantindo que todas as necessidades dos stakeholders sejam registradas de forma clara e rastreável.
+Apresentação da especificação dos requisitos do sistema **PrimeFlix**, uma plataforma de streaming integrada com IA, que oferece conteúdos globais, interatividade social e uma experiência personalizada para os usuários. A especificação está dividida em requisitos funcionais (representados por casos de uso), requisitos não funcionais e regras de negócio, garantindo que todas as necessidades dos stakeholders sejam registradas de forma clara e rastreável.
 
 ---
 
@@ -127,29 +127,45 @@ Os requisitos funcionais descrevem as capacidades que o sistema deve oferecer e 
 
 ## 3. Requisitos Não Funcionais 🛠️
 
-Estes requisitos definem atributos de qualidade e condições que o sistema deve cumprir, seguindo as categorias do modelo FURPS+.
+Estes requisitos definem atributos de qualidade e condições que o sistema deve cumprir.
 
-### 3.1. Usabilidade
-- **RNF001:** Interface intuitiva e responsiva, compatível com diversos dispositivos.
-- **RNF002:** Suporte a opções de acessibilidade (legendas, audiodescrição, ajustes de contraste).
+# Especificação de Requisitos – PrimeFlix 📊
 
-### 3.2. Confiabilidade
-- **RNF003:** Disponibilidade mínima de 99,5%.
-- **RNF004:** Mecanismos automáticos de recuperação de falhas e backup periódico dos dados.
+## 3. Requisitos Não Funcionais 🛠️
 
-### 3.3. Desempenho
-- **RNF005:** Tempo de resposta inferior a 3 segundos para iniciar a reprodução.
-- **RNF006:** Suporte a até 1 milhão de usuários simultâneos e reprodução em múltiplas resoluções.
+### Segurança 🔒
+- **Autenticação de Usuários:**
+  - Toda utilização requer autenticação do usuário através de login (e-mail e senha).
+  - Mensalmente, os usuários devem realizar a alteração da senha de acesso ao sistema.
+  - Para usuários da gerência (administradores e produtores), a autenticação será realizada utilizando duplo fator de verificação.
 
-### 3.4. Suporte e Manutenção
-- **RNF007:** Arquitetura modular que permita manutenção e atualizações sem interrupção.
-- **RNF008:** Documentação técnica completa para suporte e evolução.
+### Usabilidade 🖥️
 
-### 3.5. Implementação e Interface
-- **RNF009:** Utilização de frameworks modernos e, se necessário, arquitetura baseada em microserviços.
-- **RNF010:** Disponibilização de APIs para integração com sistemas externos.
+#### Fatores Humanos
+- **Visibilidade:**
+  - O cliente será capaz de visualizar o conteúdo em diferentes dispositivos, incluindo televisores, monitores de computadores e dispositivos móveis. Dessa forma:
+    - O texto deve ser facilmente legível a uma distância de um metro, principalmente em telas de televisores e dispositivos maiores.
+    - Cores associadas com formas comuns de daltonismo devem ser evitadas.
+- **Experiência do Usuário:**
+  - O objetivo é proporcionar uma navegação rápida e intuitiva, minimizando a frustração do usuário. Para isso:
+    - Velocidade, facilidade de navegação e processamento isento de erros são de importância primordial.
+    - O processo de login e navegação deve ser ágil e sem complicações, mantendo o usuário focado no conteúdo.
+  - Para usuários de dispositivos móveis, sinais e alertas devem ser informados por sons, além de alertas visuais, especialmente em contextos como cancelamento de uma operação ou falhas na reprodução.
 
----
+### Confiabilidade 🛡️
+
+#### Facilidade de Recuperação
+- **Recuperação de Falhas:**
+  - Se ocorrer uma falha no uso de um serviço externo (autorização de pagamento, sistema de contabilidade, etc.), o sistema tentará resolver o problema com uma solução local. Por exemplo, armazenando informações temporariamente para seguir com a operação, permitindo que o processo de compra ou consumo de conteúdo continue até que o problema seja resolvido.
+
+### Desempenho ⚡
+
+#### Velocidade de Processamento
+- **Autorização de Pagamento:**
+  - Conforme mencionado, a agilidade no processamento das vendas (ou na realização de transações) é fundamental. Para transações financeiras, como autorização de pagamento:
+    - O objetivo é obter uma autorização de pagamento em menos de 1 minuto, em 90% das vezes.
+  - O sistema deve ser capaz de processar transações financeiras e de consumo de conteúdo de forma rápida e eficiente, sem causar atrasos significativos.
+
 
 ## 4. Regras de Negócio 📏
 
