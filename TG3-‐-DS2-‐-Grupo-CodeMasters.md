@@ -1,6 +1,6 @@
 # Levantamento de Requisitos do Sistema de Streaming - PrimeFlix 🎬
 
-## 1. Funcionalidade (F - Functional) 🔧
+## 1. Funcionalidade 🔧
 - **Cadastro e Gerenciamento de Contas:**
   - O sistema deve permitir que usuários criem, editem e excluam contas.
   - Deve permitir que usuários se autentiquem via login (e-mail e senha) e definam seus perfis (usuário comum, cliente/produtor ou anunciante).
@@ -20,31 +20,31 @@
 - **Integração de Pagamentos:**
   - O sistema deve integrar métodos de pagamento (cartão de crédito, débito, PIX) para assinaturas e licenciamento.
 
-## 2. Usabilidade (U - Usability) 🖥️
+## 2. Usabilidade 🖥️
 - Interface intuitiva e responsiva, compatível com dispositivos móveis, tablets, desktops e smart TVs.
 - Opções de acessibilidade, como legendas, audiodescrição e ajustes de contraste.
 - Sistema de busca eficiente com filtros avançados.
 - Processos de cadastro e login simples e rápidos, com possibilidade de integração com redes sociais.
 
-## 3. Confiabilidade (R - Reliability) 🛡️
+## 3. Confiabilidade 🛡️
 - Disponibilidade mínima de 99,5%.
 - Mecanismos automáticos de recuperação de falhas e backup periódico dos dados críticos.
 - Criptografia para proteção de senhas e dados sensíveis.
 - Conformidade com a LGPD para proteção de dados dos usuários.
 
-## 4. Desempenho (P - Performance) ⚡
+## 4. Desempenho ⚡
 - Tempo de resposta inferior a 3 segundos para o início da reprodução de conteúdos.
 - Suporte a até 1 milhão de usuários simultâneos.
 - Reprodução de vídeos em múltiplas resoluções (480p, 720p, 1080p, 4K).
 - Uso de cache e CDN para otimização da entrega de vídeos.
 - Minimização do consumo de largura de banda em dispositivos móveis.
 
-## 5. Facilidade de Suporte e Manutenção (S - Supportability) 🛠️
+## 5. Facilidade de Suporte e Manutenção 🛠️
 - Arquitetura modular para facilitar manutenção e atualizações sem interrupção do serviço.
 - Sistema configurável, permitindo alterações nas regras de negócio sem a necessidade de mudanças no código.
 - Documentação completa para desenvolvedores e administradores.
 
-## 6. Categorias Extras (+) 🔥
+## 6. Categorias Extras 🔥
 - **Implementação:**
   - Utilização de microservices e frameworks modernos para escalabilidade e eficiência.
   - Banco de dados com suporte a armazenamento distribuído para alta disponibilidade.
@@ -60,7 +60,7 @@
 
 ---
 
-# Especificação de Requisitos – StreamFlex 📊
+# Especificação de Requisitos – PrimeFlix 📊
 
 ## 1. Introdução 📝
 Este documento apresenta a especificação dos requisitos do sistema **StreamFlex**, uma plataforma de streaming integrada com IA, que oferece conteúdos globais, interatividade social e uma experiência personalizada para os usuários. A especificação está dividida em requisitos funcionais (representados por casos de uso), requisitos não funcionais e regras de negócio, garantindo que todas as necessidades dos stakeholders sejam registradas de forma clara e rastreável.
