@@ -3,38 +3,48 @@ Diagrama UML
 ![image](https://github.com/user-attachments/assets/edd796f2-65bb-4666-bb3a-59a753d89327)
 
 
-✅ GRASP aplicados e justificativas
-Controlador (Controller)
+# ✅ GRASP Aplicados e Justificativas
 
-LoginController recebe eventos da interface (LoginView) e coordena as ações.
+## 📌 Controller — Controlador
 
-📌 GRASP: Controller — centraliza o fluxo do caso de uso.
+- **Classe:** `LoginController`
+- **Responsabilidade:** Recebe eventos da interface (`LoginView`) e coordena as ações.
+- **GRASP Aplicado:** **Controller**
+  - Centraliza o fluxo do caso de uso.
 
-Especialista em Informação (Information Expert)
+---
 
-LoginDAO conhece o acesso aos dados do usuário.
+## 📌 Expert — Especialista em Informação
 
-Usuario conhece os dados da senha e como validá-la.
+- **Classe:** `LoginDAO`
+  - Conhece o acesso aos dados do usuário.
+- **Classe:** `Usuario`
+  - Conhece os dados da senha e como validá-la.
+- **GRASP Aplicado:** **Information Expert**
+  - Cada classe é responsável pela informação que possui.
 
-📌 GRASP: Expert — cada classe é responsável pela informação que possui.
+---
 
-Baixo Acoplamento (Low Coupling)
+## 📌 Low Coupling — Baixo Acoplamento
 
-A interface (LoginView) só conhece o LoginController.
+- A interface (`LoginView`) só conhece o `LoginController`.
+- O `LoginController` delega ao `LoginService`, que delega ao `LoginDAO`.
+- **GRASP Aplicado:** **Low Coupling**
+  - Evita dependências diretas entre camadas, facilitando manutenção e testes.
 
-O LoginController delega ao LoginService que delega ao LoginDAO.
+---
 
-📌 GRASP: Low Coupling — evita dependências diretas entre camadas.
+## 📌 High Cohesion — Alta Coesão
 
-Alta Coesão (High Cohesion)
+- Cada classe tem responsabilidades específicas e bem definidas.
+- **GRASP Aplicado:** **High Cohesion**
+  - Melhora a manutenção e compreensão do sistema.
 
-Cada classe tem responsabilidades específicas e bem definidas.
+---
 
-📌 GRASP: High Cohesion — melhora a manutenção e compreensão.
+## 📌 Polymorphism — Polimorfismo (implícito)
 
-Polimorfismo (Polymorphism) (implícito)
-
-Poderia ser usado se houvesse múltiplos tipos de autenticação.
-
-Ex: AutenticadorGoogle, AutenticadorLocal, etc.
-
+- Poderia ser usado se houvesse múltiplos tipos de autenticação.
+  - Exemplo: `AutenticadorGoogle`, `AutenticadorLocal`, etc.
+- **GRASP Aplicado:** **Polymorphism**
+  - Permite tratar diferentes tipos de autenticação de forma uniforme e extensível.
