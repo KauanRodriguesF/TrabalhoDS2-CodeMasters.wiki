@@ -1,4 +1,5 @@
 ## 🔗 Conexões entre Componentes do Sistema de Streaming
+![Diagrama de Componentes2](https://github.com/user-attachments/assets/7f859181-bcf0-4c37-8fa7-c01af882e2d7)
 
 Abaixo estão descritas as conexões entre os componentes do sistema, com explicações objetivas sobre o motivo de cada dependência:
 
